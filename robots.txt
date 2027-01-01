@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kummarirahul1980.github.io/rjdevelopers/sitemap.xml
